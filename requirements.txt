@@ -1,0 +1,3 @@
+pyllamacpp
+textblob
+rich
